@@ -18,6 +18,10 @@ The product code is private; the stack is Next.js, TypeScript, PostgreSQL (Prism
 
 - **[job-search-agent](https://github.com/woffpost/job-search-agent)**: RAG + MCP server for AI job search. LLM extraction, hybrid search (pgvector + full-text), a matching agent and evals. *In progress.*
 
+#### Next up
+
+- **Offline-first shift planner for restaurants**: local-first app with its own sync engine (CRDT, WebSocket sync server, conflict resolution, presence, permissions) and an AI assistant that drafts the weekly schedule.
+
 #### Stack
 
 TypeScript · React · Next.js · Node.js · PostgreSQL · AI SDK · Claude API · MCP · Vercel · Docker
